@@ -1,3 +1,5 @@
+<p align="center"><img src="media/logo.png" width="96" alt="GitHub Projects in VS Code logo"></p>
+
 # GitHub Projects in VS Code
 
 > **Novosapiens build.** This is the `novosapiens` branch of a fork of
